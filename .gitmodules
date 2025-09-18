@@ -1,0 +1,3 @@
+[submodule "libs/memory-cleaner"]
+	path = libs/memory-cleaner
+	url = https://github.com/HaosShot/Memory_Cleaner.git
